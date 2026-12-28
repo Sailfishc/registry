@@ -1,0 +1,24 @@
+areal-harness/agent.json
+  s_0b7520f54f0e9a::t_9bf97bc6f3e5f9 1-26
+areal-harness/icon.svg
+  s_0b7520f54f0e9a::t_9bf97bc6f3e5f9 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4f63db6664c0f8e01441363d1ede5acdf3011110",
+  "prompts": {},
+  "sessions": {
+    "s_0b7520f54f0e9a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e2e-b477-7cd2-8835-f8fedea802aa",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9bf97bc6f3e5f9": 1
+  }
+}

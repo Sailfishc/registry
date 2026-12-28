@@ -1,0 +1,22 @@
+areal-harness/agent.json
+  s_e3975b024fffa3::t_4d6c2eba169e4b 4,13-14,19-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "75975ec46625808c5d4a8c0161dad4bb83522d61",
+  "prompts": {},
+  "sessions": {
+    "s_e3975b024fffa3": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "05ab8a3e-c4ae-4f74-ae78-e62637c67a6c",
+        "model": "gemini-helium-high"
+      },
+      "human_author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4d6c2eba169e4b": 1
+  }
+}

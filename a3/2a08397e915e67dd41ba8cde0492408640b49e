@@ -1,0 +1,22 @@
+areal-harness/agent.json
+  s_0b7520f54f0e9a::t_c3ddc4fd0e66cc 4,13-14,19-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a32a08397e915e67dd41ba8cde0492408640b49e",
+  "prompts": {},
+  "sessions": {
+    "s_0b7520f54f0e9a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e2e-b477-7cd2-8835-f8fedea802aa",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c3ddc4fd0e66cc": 2
+  }
+}
